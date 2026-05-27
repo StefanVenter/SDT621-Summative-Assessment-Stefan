@@ -1,0 +1,17 @@
+C:\Users\vente\source\repos\SectionC\SectionC\bin\Debug\net10.0-windows\Question1.1.exe
+C:\Users\vente\source\repos\SectionC\SectionC\bin\Debug\net10.0-windows\Question1.1.deps.json
+C:\Users\vente\source\repos\SectionC\SectionC\bin\Debug\net10.0-windows\Question1.1.runtimeconfig.json
+C:\Users\vente\source\repos\SectionC\SectionC\bin\Debug\net10.0-windows\Question1.1.dll
+C:\Users\vente\source\repos\SectionC\SectionC\bin\Debug\net10.0-windows\Question1.1.pdb
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\SectionC.Form1.resources
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.csproj.GenerateResource.cache
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.AssemblyInfoInputs.cache
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.AssemblyInfo.cs
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.csproj.CoreCompileInputs.cache
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.sourcelink.json
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.dll
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\refint\Question1.1.dll
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.pdb
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\Question1.1.genruntimeconfig.cache
+C:\Users\vente\source\repos\SectionC\SectionC\obj\Debug\net10.0-windows\ref\Question1.1.dll
